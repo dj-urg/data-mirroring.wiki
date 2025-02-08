@@ -3,7 +3,7 @@
 
 This section explains all the steps that have been taken into securing our data mirror application in terms of (1) coding practices, (2) hosting practices, (3) routing practices, and finally (4) GDPR compliance. 
 
-## Coding
+## Privacy Oriented Coding
 The application is designed with security as a priority to ensure compliance with best practices. It is built using **Flask**, a lightweight and secure Python framework. Key features include:
 - **Content Security Policy (CSP):** Prevents execution of unauthorized scripts by defining trusted sources for content.
 - **HTTPS Enforcement:** Redirects all HTTP traffic to HTTPS in production environments to encrypt communications.
@@ -12,7 +12,7 @@ The application is designed with security as a priority to ensure compliance wit
 
 All sensitive operations, such as nonce generation for CSP, are handled dynamically, making the application resistant to attacks like cross-site scripting (XSS).
 
-## Hosting
+## Hosting on a Secure Third Party
 The app is hosted on **Heroku**, a platform known for its security and scalability. Hosting measures include:
 - **HTTPS Support:** Ensures secure data transmission between users and the server.
 - **Environment Variable Management:** Secrets, such as API keys and database credentials, are stored securely using environment variables.
