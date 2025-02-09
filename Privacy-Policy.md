@@ -1,7 +1,11 @@
+# Securing the Data Mirror Application
+Welcome to the security section of our Data Mirror application. Here, we walk you through the meticulous steps we've taken to ensure your data is handled with the utmost care. This includes an overview of:
 
-# Security Best Practices
-
-This section explains all the steps that have been taken into securing our data mirror application in terms of (1) coding practices, (2) hosting practices, (3) routing practices, and finally (4) GDPR compliance. 
+Coding Practices – Adopting robust and secure development principles to safeguard the integrity of the application.
+Hosting Practices – Ensuring a secure and reliable hosting environment for seamless operation.
+Routing Practices – Implementing safe routing mechanisms to protect data during its journey.
+GDPR Compliance – Aligning with data protection regulations to respect your privacy and uphold transparency.
+Explore each area to see how security remains at the heart of our development process.
 
 ## Privacy Oriented Coding
 The application is designed with security as a priority to ensure compliance with best practices. It is built using **Flask**, a lightweight and secure Python framework. Key features include:
