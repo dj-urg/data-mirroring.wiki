@@ -1,10 +1,11 @@
 # Securing the Data Mirror Application
 Welcome to the security section of our Data Mirror application. Here, we walk you through the meticulous steps we've taken to ensure your data is handled with the utmost care. This includes an overview of:
 
-Coding Practices – Adopting robust and secure development principles to safeguard the integrity of the application.
-Hosting Practices – Ensuring a secure and reliable hosting environment for seamless operation.
-Routing Practices – Implementing safe routing mechanisms to protect data during its journey.
-GDPR Compliance – Aligning with data protection regulations to respect your privacy and uphold transparency.
+- **Coding Practices:** Adopting robust and secure development principles to safeguard the integrity of the application.
+- **Hosting Practices:** Ensuring a secure and reliable hosting environment for seamless operation.
+- **Routing Practices:** Implementing safe routing mechanisms to protect data during its journey.
+- **GDPR Compliance:** Aligning with data protection regulations to respect your privacy and uphold transparency.
+
 Explore each area to see how security remains at the heart of our development process.
 
 ## Privacy Oriented Coding
