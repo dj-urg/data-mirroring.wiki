@@ -1,21 +1,45 @@
 # Securing the Data Mirror Application
-Welcome to the security section of our Data Mirror application. Here, we walk you through the meticulous steps we've taken to ensure your data is handled with the utmost care. This includes an overview of:
+Welcome to the security section of our Data Mirror application. Here, we walk you through the various steps we've taken to ensure your data is handled with the utmost care. This includes an overview of:
 
 - **Coding Practices:** Adopting robust and secure development principles to safeguard the integrity of the application.
 - **Hosting Practices:** Ensuring a secure and reliable hosting environment for seamless operation.
 - **Routing Practices:** Implementing safe routing mechanisms to protect data during its journey.
 - **GDPR Compliance:** Aligning with data protection regulations to respect your privacy and uphold transparency.
 
+The security of our website has been tested using the [https://www.immuniweb.com/websec/](ImmuniWeb Website Security Test).
+
 Explore each area to see how security remains at the heart of our development process.
 
-## Privacy Oriented Coding
-The application is designed with security as a priority to ensure compliance with best practices. It is built using **Flask**, a lightweight and secure Python framework. Key features include:
-- **Content Security Policy (CSP):** Prevents execution of unauthorized scripts by defining trusted sources for content.
-- **HTTPS Enforcement:** Redirects all HTTP traffic to HTTPS in production environments to encrypt communications.
-- **Session Management:** Uses session-based authentication to ensure only authorized users access sensitive routes.
-- **Modular Design:** Separates concerns in the codebase for better maintainability and reduced risk of vulnerabilities.
+## Privacy-Oriented Coding
 
-All sensitive operations, such as nonce generation for CSP, are handled dynamically, making the application resistant to attacks like cross-site scripting (XSS).
+This application is designed with privacy and security as top priorities, adhering to best practices to ensure data protection and secure operations. Key measures include:
+
+### Framework and Design
+- **Flask Framework:** The application is built on Flask, a lightweight and secure Python framework known for its simplicity and robustness.
+- **Modular Architecture:** The codebase follows a modular design, promoting separation of concerns. This approach enhances maintainability and minimizes the risk of vulnerabilities by isolating critical components.
+
+### Security Features
+- **Content Security Policy (CSP):** A dynamic CSP is applied to every response, utilizing nonces to prevent the execution of unauthorized scripts and restrict trusted sources for content (e.g., styles, fonts, and images). This significantly reduces the risk of cross-site scripting (XSS) attacks.
+- **HTTPS Enforcement:** HTTP traffic is automatically redirected to HTTPS in production environments to ensure encrypted communications. This is achieved through strict request handling and checks for secure origins.
+- **Strict Security Headers:** Key headers like `Strict-Transport-Security`, `X-Content-Type-Options`, `X-Frame-Options`, and `Referrer-Policy` are included to defend against common web vulnerabilities such as clickjacking, MIME-type sniffing, and insecure resource sharing.
+- **Session Management:** Secure and HTTP-only cookies are used with SameSite policies to protect session data. Session lifetime is limited, and additional measures like CSRF protection ensure safe interactions with the server.
+- **Temporary File Management:** Temporary files are automatically cleaned up after each session and periodically to prevent accidental data retention and reduce the risk of unauthorized access.
+
+### Additional Safeguards
+- **Rate Limiting:** To mitigate the risk of denial-of-service (DoS) attacks, API endpoints are protected with rate limits, ensuring fair usage and service availability.
+- **Authentication and Access Control:** Only authenticated users can access sensitive routes. Authentication is handled securely, and input validation is enforced to prevent injection attacks.
+- **Cross-Origin Resource Sharing (CORS):** CORS is configured to allow only trusted origins, preventing unauthorized domains from interacting with the application.
+- **Logging and Monitoring:** Comprehensive logging is in place to monitor application behavior and track potential security events while avoiding logging sensitive user data.
+- **File Sanitization:** Uploaded files are thoroughly validated and securely stored in temporary directories. Strict checks are implemented to prevent directory traversal attacks or unauthorized file access.
+
+### Privacy Commitment
+This application is designed to prioritize user privacy:
+- **No Data Retention:** User data is processed only during the session and deleted after the session ends, ensuring no residual data is stored on the server.
+- **Scoped Permissions:** The application uses a principle of least privilege, granting only the necessary permissions for specific operations.
+
+By combining these features, this application delivers a secure and privacy-conscious user experience while meeting modern security standards.
+
+In addition, we have enabled various security features within GitHub such as **Dependabot alerts**, which flags vulnerability in the code base and **Code scanning alerts**, which automatically detect common vulnerability and coding errors. 
 
 ## Hosting on a Secure Third Party
 The app is hosted on **Heroku**, a platform known for its security and scalability. Hosting measures include:
